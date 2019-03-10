@@ -1,1 +1,1 @@
-For installing and using Kopano4s please refer to [Z-Hub.io K4S WIki](https://wiki.z-hub.io/display/K4S) which includes FAQs etc. and we want to maintain it on one place. 
+For installing and using Kopano4s please refer to [Z-Hub.io K4S Wiki](https://wiki.z-hub.io/display/K4S) which includes FAQs etc. and we want to maintain it on one place. 
